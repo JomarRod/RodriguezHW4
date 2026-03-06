@@ -1,0 +1,5 @@
+#!/bin/bash
+echo "Building myMakeLEDc"
+gcc myMakeLED.c -o myMakeLEDc
+echo "Finished"
+

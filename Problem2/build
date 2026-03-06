@@ -1,0 +1,5 @@
+#!/bin/bash
+echo "Building helloworldc executable"
+gcc helloworld.c -o helloworldc
+echo "Finished"
+
